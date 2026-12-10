@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sksnursing.org/</loc><priority>1.0</priority></url>
+  <url><loc>https://sksnursing.org/about</loc><priority>0.9</priority></url>
+  <url><loc>https://sksnursing.org/academics</loc><priority>0.9</priority></url>
+  <url><loc>https://sksnursing.org/admissions</loc><priority>0.95</priority></url>
+  <url><loc>https://sksnursing.org/faculty</loc><priority>0.8</priority></url>
+  <url><loc>https://sksnursing.org/parent-hospital</loc><priority>0.85</priority></url>
+  <url><loc>https://sksnursing.org/facilities</loc><priority>0.85</priority></url>
+  <url><loc>https://sksnursing.org/upcoming-infrastructure</loc><priority>0.75</priority></url>
+  <url><loc>https://sksnursing.org/events</loc><priority>0.85</priority></url>
+  <url><loc>https://sksnursing.org/gallery</loc><priority>0.8</priority></url>
+  <url><loc>https://sksnursing.org/circulars</loc><priority>0.85</priority></url>
+  <url><loc>https://sksnursing.org/alumni</loc><priority>0.75</priority></url>
+  <url><loc>https://sksnursing.org/alumni/register</loc><priority>0.7</priority></url>
+  <url><loc>https://sksnursing.org/alumni/gallery</loc><priority>0.7</priority></url>
+  <url><loc>https://sksnursing.org/careers</loc><priority>0.75</priority></url>
+  <url><loc>https://sksnursing.org/payments</loc><priority>0.75</priority></url>
+  <url><loc>https://sksnursing.org/contact</loc><priority>0.9</priority></url>
+</urlset>
+

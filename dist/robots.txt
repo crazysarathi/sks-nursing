@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sksnursing.org/sitemap.xml
+

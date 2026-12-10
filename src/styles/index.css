@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  /* SKS College of Nursing — Centralized Institutional Design Tokens */
+  --color-navy-950: #061325;
+  --color-navy-900: #0B1F3A;
+  --color-navy-800: #122E54;
+  --color-royal-700: #163E70;
+  --color-royal-600: #1B4D89;
+  --color-royal-500: #2563A8;
+  --color-royal-100: #E6EFF8;
+  --color-royal-50: #F2F6FB;
+
+  --color-gold-600: #A67E2E;
+  --color-gold-500: #C59B43;
+  --color-gold-400: #D8B465;
+  --color-gold-100: #F8F1E1;
+
+  --color-ivory-50: #FAF9F6;
+  --color-surface-50: #F8F9FB;
+  --color-surface-100: #F0F3F7;
+  --color-ink-900: #101D2E;
+  --color-ink-700: #2D3E52;
+  --color-ink-500: #55667A;
+  --color-ink-400: #7B8B9E;
+
+  /* Typography */
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Modern Curved Radius System */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-dialog: 28px;
+  --radius-pill: 9999px;
+
+  /* Sophisticated Institutional Elevation Shadows */
+  --shadow-soft: 0 2px 10px -2px rgba(11, 31, 58, 0.06), 0 1px 3px rgba(11, 31, 58, 0.04);
+  --shadow-card: 0 10px 30px -10px rgba(11, 31, 58, 0.09), 0 2px 8px -2px rgba(11, 31, 58, 0.04);
+  --shadow-elevated: 0 22px 50px -14px rgba(11, 31, 58, 0.16), 0 6px 16px -6px rgba(11, 31, 58, 0.06);
+  --shadow-dialog: 0 32px 70px -15px rgba(6, 19, 37, 0.35), 0 12px 24px -8px rgba(6, 19, 37, 0.18);
+  --shadow-glow-royal: 0 0 0 4px rgba(27, 77, 137, 0.14);
+  --shadow-glow-gold: 0 0 0 4px rgba(197, 155, 67, 0.22);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink-900);
+    background-color: var(--color-surface-50);
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold-500);
+    outline-offset: 2px;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+/* Editorial hairline divider */
+.editorial-rule {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(197, 155, 67, 0.75) 0%, rgba(27, 77, 137, 0.22) 55%, transparent 100%);
+}
+
+/* Subtle architectural grid texture for dark hero sections */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Glass surface utility */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
